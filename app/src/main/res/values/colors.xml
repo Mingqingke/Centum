@@ -1,0 +1,8 @@
+<resources>
+    <color name="window_background">#F4F4F6</color>
+    <color name="widget_ink">#0A0A0A</color>
+    <color name="widget_secondary">#8A8F98</color>
+    <color name="widget_accent">#2F9F68</color>
+    <color name="widget_track">#E6E8EC</color>
+    <color name="ic_launcher_bg">#D8F1DE</color>
+</resources>

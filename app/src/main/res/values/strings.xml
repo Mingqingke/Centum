@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Centum</string>
+    <string name="accessibility_desc">用于在微信付款页面出现时检测并退出 帮助守住每月额度</string>
+    <string name="widget_desc">本月还剩多少钱</string>
+</resources>
